@@ -25,3 +25,6 @@ restart:
 
 build:
 	cd localdocker && docker compose build
+
+status:
+	./status.sh
